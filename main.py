@@ -52,7 +52,12 @@ FUNDS = {
     "Bandhan Small Cap Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/bandhan-small-cap-fund-regular-plan-growth/MAG2106"
     },
-
+    "Axis Multicap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/axis-multicap-fund-regular-plan-/MAA959"
+    },
+    "HSBC Midcap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/hsbc-mid-cap-fund-regular-plan/MCC037"
+    },
     "Kotak Multi Cap Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-multicap-fund-regular-plan/MKM1397"
     },
