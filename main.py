@@ -61,7 +61,9 @@ FUNDS = {
     "Kotak Multi Cap Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-multicap-fund-regular-plan/MKM1397"
     },
-
+    "Nippon India Active Momentum Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-active-momentum-fund-regular-plan-growth/MRCA126"
+    },
     "Nippon India Multi Asset Allocation Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-multi-asset-fund-regular-plan/MRC2856"
     },
