@@ -49,38 +49,76 @@ MAX_RETRIES = 2
 # ============================================================
 
 FUNDS = {
-    "Bandhan Small Cap Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/bandhan-small-cap-fund-regular-plan-growth/MAG2106"
-    },
     "Axis Multicap Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/axis-multicap-fund-regular-plan-/MAA959"
     },
-    "HSBC Midcap Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/hsbc-mid-cap-fund-regular-plan/MCC037"
-    },
-    "Kotak Multi Cap Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-multicap-fund-regular-plan/MKM1397"
-    },
-    "Nippon India Active Momentum Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-active-momentum-fund-regular-plan-growth/MRCA126"
-    },
-    "Nippon India Multi Asset Allocation Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-multi-asset-fund-regular-plan/MRC2856"
-    },
+
     "Bandhan Large & Mid Cap Fund - Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/bandhan-large-mid-cap-fund-regular-plan-growth/MAG091"
-    },
-
-    "ICICI Prudential Nifty Midcap 150 Index Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-nifty-midcap-150-index-fund-regular-plan/MPI4540"
     },
 
     "Bandhan Multi-Factor Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/bandhan-multi-factor-fund-regular-plan-growth/MAGA093"
     },
 
+    "Bandhan Small Cap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/bandhan-small-cap-fund-regular-plan-growth/MAG2106"
+    },
+
+    "Franklin India Arbitrage Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-arbitrage-fund-regular-plan-growth/MTEA038"
+    },
+
+    "Franklin India Flexi Cap Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-flexi-cap-fund-regular-plan/MKP003"
+    },
+
+    "Franklin India Opportunities Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-opportunities-fund-regular-plan/MKP028"
+    },
+
+    "HDFC Large & Mid Cap Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/hdfc-large-and-mid-cap-fund/MMS001"
+    },
+
     "HDFC Multi-Asset Active FoF Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/hdfc-asset-allocator-fund-of-funds-regular-plan/MHD3469"
+    },
+
+    "HSBC Large and Mid Cap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/hsbc-large-mid-cap-fund-regular-plan/MHS528"
+    },
+
+    "HSBC Midcap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/hsbc-mid-cap-fund-regular-plan/MCC037"
+    },
+
+    "ICICI Prudential Balanced Advantage Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-balanced-advantage-fund/MPI126"
+    },
+
+    "ICICI Prudential Dynamic Asset Allocation Active FOF Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-asset-allocator-fund/MPI072"
+    },
+
+    "ICICI Prudential Large & Mid Cap Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-large-mid-cap-fund/MPI003"
+    },
+
+    "ICICI Prudential Nifty50 Equal Weight Index Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-nifty50-equal-weight-index-fund-regular-plan-/MPI4613"
+    },
+
+    "ICICI Prudential Nifty Midcap 150 Index Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-nifty-midcap-150-index-fund-regular-plan/MPI4540"
+    },
+
+    "Kotak Arbitrage Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-equity-arbitrage-fund-regular-plan/MKM079"
+    },
+
+    "Kotak Balance Advantage Fund": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-balanced-advantage-fund-regular-plan/MKM1177"
     },
 
     "Kotak Equity Savings Fund Regular Growth": {
@@ -91,64 +129,32 @@ FUNDS = {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-all-weather-debt-fof-regular-plan/MKM1460"
     },
 
-    "ICICI Prudential Nifty50 Equal Weight Index Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-nifty50-equal-weight-index-fund-regular-plan-/MPI4613"
+    "Kotak Mid Cap Fund Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-midcap-fund-regular-plan/MKM099"
     },
 
     "Kotak Multi Asset Allocation Fund Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-multi-asset-allocation-fund-regular-plan-growth/MKMA059"
     },
 
+    "Kotak Multi Cap Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-multicap-fund-regular-plan/MKM1397"
+    },
+
+    "Nippon India Active Momentum Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-active-momentum-fund-regular-plan-growth/MRCA126"
+    },
+
     "Nippon India Growth Mid Cap Fund Regular- Growth Plan - Growth Option": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-growth-fund-retail-plan/MRC008"
-    },
-
-    "ICICI Prudential Large & Mid Cap Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-large-mid-cap-fund/MPI003"
-    },
-
-    "HDFC Large & Mid Cap Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/hdfc-large-and-mid-cap-fund/MMS001"
     },
 
     "Nippon India Multi - Asset Omni FoF Regular Growth": {
         "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-asset-allocator-fof-regular-plan/MRC2872"
     },
 
-    "Kotak Mid Cap Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-midcap-fund-regular-plan/MKM099"
-    },
-
-    "ICICI Prudential Dynamic Asset Allocation Active FOF Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-asset-allocator-fund/MPI072"
-    },
-
-    "Franklin India Opportunities Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-opportunities-fund-regular-plan/MKP028"
-    },
-
-    "Franklin India Flexi Cap Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-flexi-cap-fund-regular-plan/MKP003"
-    },
-
-    "ICICI Prudential Balanced Advantage Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/icici-prudential-balanced-advantage-fund/MPI126"
-    },
-
-    "Kotak Balance Advantage Fund": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-balanced-advantage-fund-regular-plan/MKM1177"
-    },
-
-    "Kotak Arbitrage Fund Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/kotak-equity-arbitrage-fund-regular-plan/MKM079"
-    },
-
-    "Franklin India Arbitrage Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/franklin-india-arbitrage-fund-regular-plan-growth/MTEA038"
-    },
-
-    "HSBC Large and Mid Cap Fund Regular Growth": {
-        "url": "https://www.moneycontrol.com/mutual-funds/nav/hsbc-large-mid-cap-fund-regular-plan/MHS528"
+    "Nippon India Multi Asset Allocation Fund Regular Growth": {
+        "url": "https://www.moneycontrol.com/mutual-funds/nav/nippon-india-multi-asset-fund-regular-plan/MRC2856"
     },
 }
 
